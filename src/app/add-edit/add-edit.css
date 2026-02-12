@@ -1,0 +1,73 @@
+/* Full background */
+.form-page {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Glass card */
+.form-card {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(12px);
+    padding: 35px;
+    border-radius: 12px;
+    width: 350px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.form-card h2 {
+    margin-bottom: 20px;
+}
+
+/* Inputs */
+.form-card input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+/* Buttons container */
+.buttons {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Save Button */
+.save-btn {
+    background: #2ecc71;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    width: 48%;
+    transition: 0.3s;
+}
+
+.save-btn:hover {
+    background: #27ae60;
+}
+
+/* Cancel Button */
+.cancel-btn {
+    background: #e74c3c;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    width: 48%;
+    transition: 0.3s;
+}
+
+.cancel-btn:hover {
+    background: #c0392b;
+}

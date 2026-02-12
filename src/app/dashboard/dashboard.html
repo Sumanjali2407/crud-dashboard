@@ -1,0 +1,52 @@
+<div class="layout">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2 class="logo">Admin</h2>
+
+        <ul>
+            <li (click)="goToList()">📋 User List</li>
+            <li (click)="goToAdd()">➕ Add User</li>
+            <li class="count">👥 Total Users: {{ users.length }}</li>
+        </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+
+        <h2>User List</h2>
+
+        <div class="search-container">
+            <input type="text" placeholder="🔍 Search by name or email..." [(ngModel)]="searchText">
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Name</th>
+                    <th>Email</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr *ngFor="let user of filteredUsers(); let i = index">
+                    <td>{{ i + 1 }}</td>
+                    <td>{{ user.name }}</td>
+                    <td>{{ user.email }}</td>
+                    <td>
+                        <button (click)="editUser(i)" class="edit-btn">Edit</button>
+                        <button (click)="deleteUser(i)" class="delete-btn">Delete</button>
+                    </td>
+                </tr>
+
+                <tr *ngIf="users.length === 0">
+                    <td colspan="4" class="empty">No users found</td>
+                </tr>
+            </tbody>
+        </table>
+        <button (click)="logout()">Logout</button>
+
+    </div>
+</div>
